@@ -157,7 +157,7 @@
         <configuration>
           <archive>
             <manifest>
-              <mainClass>com.ibm.example.App</mainClass>
+              <mainClass>com.ibm.sk.fots.App</mainClass>
             </manifest>
           </archive>
         </configuration>
